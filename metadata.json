@@ -1,0 +1,6 @@
+{
+  "name": "EduHR — Sistem Informasi Manajemen SDM Pendidikan",
+  "description": "Sistem informasi manajemen sumber daya manusia pendidikan terintegrasi untuk sekolah, madrasah, dan lembaga pendidikan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
